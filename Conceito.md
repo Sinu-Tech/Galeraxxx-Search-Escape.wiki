@@ -2,10 +2,9 @@ Welcome to the Galeraxxx-Ia-Escape wiki!
 
 
 Algoritmos de busca
-- profundidade
 - a estrela
 
-jogo: ( fugir das garelaxx IA )
+jogo: ( fugir das garelaxxx IA )
 como funciona:
 	player: foge pelo mapa aleatoriamente
 	bot: tenta pegar o player
@@ -19,12 +18,12 @@ mapeamento:
 - matriz 20*20
 
 
-obstaculos:
+obstáculos:
 - paredes
 - bot
 
 movimentação(BOT):
-- ele faz a expanção nas direções laterais que nao são obstaculos
+- ele faz a expansão nas direções laterais que não são obstáculos
 
 bot:
 - calcula a rota a cada 5s
@@ -32,12 +31,11 @@ bot:
 
 arquitetura:
 - python
-- matplot.lib
-- pygame.lib
-- backtrack
+- numpy
+- pygame
 
-extra ( que nao vamos fazer ):
+extra:
 - aceleração de 0.01 no bot (exponencial)
 - cores para o usuário
 - implementar saídas (finish para ganhar)
-- gerar labirintos aleatorios e diferentes
+- gerar labirintos aleatórios e diferentes
