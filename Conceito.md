@@ -1,7 +1,7 @@
 # A ideia principal do jogo
 
 ## Algoritmos de busca
-- A*
+	A*
 
 ## Jogo: ( fugir das garelaxxx IA )
 
