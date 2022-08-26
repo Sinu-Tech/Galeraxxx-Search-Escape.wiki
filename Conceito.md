@@ -1,40 +1,41 @@
-Welcome to the Galeraxxx-Ia-Escape wiki!
+# A ideia principal do jogo
 
+## Algoritmos de busca
+- A*
 
-Algoritmos de busca
-- a estrela
+## Jogo: ( fugir das garelaxxx IA )
 
-jogo: ( fugir das garelaxxx IA )
-como funciona:
+### como funciona:
 	player: foge pelo mapa aleatoriamente
 	bot: tenta pegar o player
- como ganha:
-	não ganha.
+### como ganha:
+	não ganha... a meta é durar mais tempo vivo.
 
+## Configurações:
 - jogador com a velocidade 1.2
 - bot velocidade inicial 1.0 
 
-mapeamento:
+## Mapeamento:
 - matriz 20*20
 
 
-obstáculos:
-- paredes
-- bot
+## Obstáculos:
+- paredes (para Player e Bot)
+- bot (para Player)
 
-movimentação(BOT):
+## Movimentação(BOT):
 - ele faz a expansão nas direções laterais que não são obstáculos
 
-bot:
+## Bot:
 - calcula a rota a cada 5s
 - a cada calculo segue 5 passos
 
-arquitetura:
+## Arquitetura:
 - python
 - numpy
 - pygame
 
-extra:
+## Extra:
 - aceleração de 0.01 no bot (exponencial)
 - cores para o usuário
 - implementar saídas (finish para ganhar)
